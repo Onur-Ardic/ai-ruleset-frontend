@@ -97,7 +97,8 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>AI Ruleset Generator v1.0 - Yapay Zeka Destekli Geliştirme</p>
+        <p>AI Ruleset Generator v1.0 - Team Saffet Member Onur Ardıç</p>
+        <h3>Tüm Hakları Saklıdır - Atmosware</h3>
       </footer>
     </div>
   );
