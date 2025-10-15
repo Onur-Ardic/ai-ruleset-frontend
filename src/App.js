@@ -11,6 +11,7 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [apiStatus, setApiStatus] = useState(null);
+  console.log('Zeki Mürende bizi görecek mi ?');
 
   // Check API status on component mount
   useEffect(() => {
@@ -97,7 +98,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>AI Ruleset Generator v1.0 - Team Saffet Member Onur Ardıç</p>
+        <p>AI Ruleset Generator v1.0 - Team Saffet</p>
         <h3>Tüm Hakları Saklıdır - Atmosware</h3>
       </footer>
     </div>
