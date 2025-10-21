@@ -12,6 +12,8 @@ function App() {
   const [error, setError] = useState(null);
   const [apiStatus, setApiStatus] = useState(null);
 
+  console.log('API Base URL:', API_BASE_URL);
+
   // Check API status on component mount
   useEffect(() => {
     const checkApiStatus = async () => {
