@@ -26,6 +26,9 @@ function App() {
     checkApiStatus();
   }, []);
 
+
+  console.log('API Status:', apiStatus);
+  
   const handleFormSubmit = async (projectData) => {
     setLoading(true);
     setError(null);
@@ -97,7 +100,7 @@ function App() {
       </main>
 
       <footer className="App-footer">
-        <p>AI Ruleset Generator v1.0 - Team Saffet Member Onur Ardıç</p>
+     
         <h3>Tüm Hakları Saklıdır - Atmosware</h3>
       </footer>
     </div>
